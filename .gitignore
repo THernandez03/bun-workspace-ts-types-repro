@@ -1,0 +1,10 @@
+node_modules/
+bun.lock
+pnpm-lock.yaml
+yarn.lock
+nub.lock
+.yarnrc.yml
+.npmrc
+.pnp.*
+.yarn/
+.claude/

@@ -1,0 +1,14 @@
+{
+  "name": "nub-comparison",
+  "private": true,
+  "workspaces": [
+    "web"
+  ],
+  "devEngines": {
+    "packageManager": {
+      "name": "nub",
+      "version": "^0.6.0",
+      "onFail": "warn"
+    }
+  }
+}
